@@ -28,7 +28,7 @@ Website: **[ericrolph.com](https://ericrolph.com)** · Hugging Face: **[SilentMr
 ### Robotics, Simulation & Local AI Tooling
 | Project | What it does | Stack |
 |---|---|---|
-| **[microduck-robot-brain](https://github.com/eric-rolph/microduck-robot-brain)** (`v2.0.0`) | Four-tier autonomous brain for Pollen Robotics Microduck + Universal ReActor v3 (5,102 mocap clips → 1 ONNX, Video-to-Duck, Prompt-to-Duck · **[HF Model](https://huggingface.co/SilentMrE/microduck-universal-reactor)**) | Python, C++20, MuJoCo, ONNX |
+| **[microduck-robot-brain](https://github.com/eric-rolph/microduck-robot-brain)** (`v2.0.0`) | Four-tier autonomous brain for Pollen Robotics Microduck + Universal ReActor v3 (5,102 mocap clips → 1 ONNX, Video-to-Duck, Prompt-to-Duck · **[Live Showcase](https://huggingface.co/spaces/SilentMrE/microduck-universal-reactor-showcase) · [HF Model](https://huggingface.co/SilentMrE/microduck-universal-reactor)**) | Python, C++20, MuJoCo, ONNX |
 | **[beamng-mcp](https://github.com/eric-rolph/beamng-mcp)** (`v1.0.0`) | Local-first MCP server for BeamNG.drive with 66 curated tools, Native BeamNG MCP parity, Level/Visual QA, and GPU vision | Python, Lua, MCP |
 | **[llm-benchmark](https://github.com/eric-rolph/llm-benchmark)** (`v0.4.0`) | Reproducible local LLM eval suite for Ollama, LM Studio, vLLM, and llama.cpp (87 tasks, agent loop & replay scoring, Arena ELO, HTML/PDF reports) | Python |
 | **[foley-forge](https://github.com/eric-rolph/foley-forge)** (`v0.3.0`) | On-device VLM auto-foley, loudness/auto-duck mix engine, beat-snapped transitions, and talking-head captions/trim toolkit for Resolve, Premiere & FCP | Python, Local VLM, FFmpeg |
