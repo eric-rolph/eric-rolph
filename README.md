@@ -12,13 +12,14 @@ Website: **[ericrolph.com](https://ericrolph.com)** | Hugging Face: **[SilentMrE
 | **[esp32-radar-tracker](https://github.com/eric-rolph/esp32-radar-tracker)** (`v2.0.0`) | Real-time 24GHz mmWave radar motion tracker (HLK-LD2450 + SSD1306 OLED) with Alien Motion Tracker visuals & browser **[Live Radar Scope](https://eric-rolph.github.io/esp32-radar-tracker/)** | ESP32-S3, Arduino C++, CircuitPython, Web Serial |
 | **[esp-vocat-voice-assistant](https://github.com/eric-rolph/esp-vocat-voice-assistant)** (`v1.0.0`) | Direct-to-OpenAI Realtime API voice assistant on Espressif VoCat / Echo Ear — no proxy server | ESP32-S3, ESP-IDF, C++, WebSocket |
 | **[pi5-local-voice-assistant](https://github.com/eric-rolph/pi5-local-voice-assistant)** (`v1.0.0`) | 100% offline voice assistant (Parakeet ONNX STT + streaming Ollama + Piper/Kitten TTS) with Voice Bonnet & RGB LEDs | Raspberry Pi 5, Python, ONNX, Ollama |
-| **[open-ambilight](https://github.com/eric-rolph/open-ambilight)** (`v1.0.0`) | Zero-install browser/PWA Ambilight screen sync & Adalight WS2812B LED controller (**[Live App](https://eric-rolph.github.io/open-ambilight/)**) | TypeScript, Web Serial API, Vite |
+| **[open-ambilight-classic](https://github.com/eric-rolph/open-ambilight-classic)** (`v6.0.0`) | **Open Ambilight Classic** — zero-install browser/PWA Ambilight screen sync, MSI/ASUS motherboard WebHID ARGB, USB Adalight/WLED LED strip controller, 43 scenes & 3D home/stage designer (**[Live App](https://eric-rolph.github.io/open-ambilight-classic/)**) | TypeScript, Web Serial, WebHID, Three.js, Vite |
 | **[magtag](https://github.com/eric-rolph/magtag)** (`v4.0.2`) | Offline e-paper air quality & weather station (PM2.5, BME280, NowCast AQI, persistent history) | CircuitPython, Adafruit MagTag |
 | **[m5stack-atom-echo-voice-assistant](https://github.com/eric-rolph/m5stack-atom-echo-voice-assistant)** (`v1.0.0`) | Bare-metal OpenAI Realtime voice assistant for the M5Stack ATOM Echo | ESP32, ESP-IDF, C |
 
 ### 3D Graphics, Blender Physics & Networking
 | Project | What it does | Stack |
 |---|---|---|
+| **[open-ambilight](https://github.com/eric-rolph/open-ambilight)** (`v6.0.0`) | **Open Ambilight Studio** — browser 3D lighting console, 16×8 video walls & AI Director (**[Live Studio](https://eric-rolph.github.io/open-ambilight/)** / **[Wall Studio](https://eric-rolph.github.io/open-ambilight/walls.html)**) | TypeScript, WebGL2, GLSL, DMX/Art-Net/sACN, Node.js |
 | **[packet-highway](https://github.com/eric-rolph/packet-highway)** (`v1.0.0`) | 3D network traffic & Wireshark `.pcap` visualizer — packets drive down a divided highway by protocol | Python, FastAPI, Scapy, Three.js |
 | **[st-flip-blender](https://github.com/eric-rolph/st-flip-blender)** (`v0.43.0`) | Large-time-step FLIP liquid simulation add-on for Blender 4.2+/5 (SIGGRAPH 2026 implementation + differentiable Warp R1–R3 research) | Python, CUDA, Warp, Blender |
 | **[unwrap-variations](https://github.com/eric-rolph/unwrap-variations)** (`v0.1.0`) | Variational UV unwrapping add-on for Blender 4/5 — generate, score by distortion, and branch mutations | Python, Blender |
