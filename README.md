@@ -2,7 +2,7 @@
 
 I build offline AI tools, ESP32 and Raspberry Pi hardware, GPU graphics and Blender physics add-ons, bipedal robotics software, and browser synths and games.
 
-Website: **[ericrolph.com](https://ericrolph.com)** | Hugging Face: **[SilentMrE](https://huggingface.co/SilentMrE)**
+Website: **[ericrolph.com](https://ericrolph.com)** | Hugging Face: **[eric-rolph](https://huggingface.co/eric-rolph)**
 
 ---
 
